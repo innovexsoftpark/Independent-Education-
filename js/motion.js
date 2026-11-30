@@ -47,7 +47,7 @@
      full-width, auto-playing reel above the home hero. It tells the student's
      story: destinations, interleaved with the site's own photos of a counsellor,
      a student on a university campus, an information session and students
-     departing. Order (owner request): a student first, the events slide last (owner 2026-11-24). Every word on a slide is wording already used on the site, and
+     departing. Order (owner request): a student first, events, then preparing to depart last (owner 2026-11-30). Every word on a slide is wording already used on the site, and
      every link goes to an existing page. */
   var lhero = d.querySelector('section.lhero');
   if (lhero && !d.querySelector('.ie-reel')) (function () {
@@ -64,13 +64,13 @@
       dst('ie-moher', 'Ireland', 'study-in-ireland.html', '67% 50%'),
       dst('nl-windmills', 'Netherlands', 'study-in-the-netherlands.html', '25% 50%'),
       dst('eu-collage', 'Europe', 'study-in-europe.html', '35% 45%'),
-      ['img/prepare-depart-fhd.webp', 'img/prepare-depart-fhd.webp', 'Preparing to depart', 'preparing-to-depart.html', '36% 0%', 'Help beyond your visa', 'Pre-departure support', 'pre-departure-support.html', 'r'],
       dst('my-kl', 'Malaysia', 'study-in-malaysia.html', '50% 45%'),
       dst('kr-palace', 'South Korea', 'study-in-south-korea.html', '50% 50%'),
       dst('tr-cappadocia', 'Türkiye', 'study-in-turkiye.html', '50% 50%'),
       dst('cn-greatwall', 'China', 'study-in-china.html', '62% 50%'),
       ['img/svc-career-fhd.webp', 'img/svc-career-fhd.webp', 'Free counselling', 'booking.html', '44% 40%', 'Honest advice', 'Book free counselling', 'booking.html', ''],
-      ['img/events-fhd.webp', 'img/events-fhd.webp', 'Events', 'events.html', '58% 40%', 'Many destinations, one team', 'Book free counselling', 'booking.html', '']
+      ['img/events-fhd.webp', 'img/events-fhd.webp', 'Events', 'events.html', '58% 40%', 'Many destinations, one team', 'Book free counselling', 'booking.html', ''],
+      ['img/prepare-depart-fhd.webp', 'img/prepare-depart-fhd.webp', 'Preparing to depart', 'preparing-to-depart.html', '36% 0%', 'Help beyond your visa', 'Pre-departure support', 'pre-departure-support.html', 'r']
     ];
     var DUR = 2600;
     var small = (w.innerWidth || 1200) < 700;
