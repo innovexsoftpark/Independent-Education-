@@ -56,11 +56,6 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px
 .ie-phfx i{position:absolute;display:block;will-change:transform}
 .ie-phfx .g1{width:520px;height:520px;right:-120px;top:-260px;border-radius:50%;background:radial-gradient(closest-side,rgba(56,182,255,.32),rgba(56,182,255,0))}
 .ie-phfx .g2{width:460px;height:460px;left:-160px;bottom:-300px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,145,77,.26),rgba(255,145,77,0))}
-/* the logo's three shapes: orange leaf, green tile, blue tile */
-.ie-phfx .m1{width:64px;height:126px;right:calc(6% + 78px);top:50%;margin-top:-63px;background:var(--ie-o);border-radius:64px 10px 64px 10px;opacity:.9}
-.ie-phfx .m2{width:60px;height:60px;right:calc(6% + 8px);top:50%;margin-top:-64px;background:var(--ie-g);border-radius:10px 30px 10px 30px;opacity:.9}
-.ie-phfx .m3{width:60px;height:60px;right:calc(6% + 8px);top:50%;margin-top:4px;background:var(--ie-b);border-radius:30px 10px 30px 10px;opacity:.9}
-@media (max-width:760px){.ie-phfx .m1,.ie-phfx .m2,.ie-phfx .m3{opacity:.22;scale:.7;transform-origin:100% 50%;right:-6px}.ie-phfx .m1{right:62px}}
 .pagehead h1::after{content:"";display:block;width:72px;height:5px;margin-top:16px;border-radius:5px;background:var(--ie-grad)}
 
 /* ---------- cards ---------- */
@@ -116,9 +111,6 @@ main section > .wrap > h2:not(.vh){position:relative}
 
   .ie-phfx .g1{animation:ieD3 20s ease-in-out infinite alternate}
   .ie-phfx .g2{animation:ieD1 24s ease-in-out infinite alternate}
-  .ie-phfx .m1{animation:ieIn .9s var(--ie-ease) .1s both,ieBob 7s ease-in-out 1s infinite}
-  .ie-phfx .m2{animation:ieIn .9s var(--ie-ease) .22s both,ieBob 7s ease-in-out 1.4s infinite}
-  .ie-phfx .m3{animation:ieIn .9s var(--ie-ease) .34s both,ieBob 7s ease-in-out 1.8s infinite}
   .pagehead .crumbs{animation:ieRise .8s var(--ie-ease) both}
   .pagehead h1{animation:ieRise 1s var(--ie-ease) .1s both}
   .pagehead h1::after{animation:ieGrow 1s var(--ie-ease) .45s both;transform-origin:0 50%}

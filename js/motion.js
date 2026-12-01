@@ -170,7 +170,7 @@
   var heads = d.querySelectorAll('.pagehead');
   for (var i = 0; i < heads.length; i++) {
     heads[i].insertBefore(deco('div', 'ie-phfx',
-      '<i class="g1"></i><i class="g2"></i><i class="m1"></i><i class="m2"></i><i class="m3"></i>'), heads[i].firstChild);
+      '<i class="g1"></i><i class="g2"></i>'  /* logo shapes removed (owner request 2026-12-01) */), heads[i].firstChild);
   }
 
   /* Pause background loops while they are off screen (saves battery) */
