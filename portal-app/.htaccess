@@ -1,0 +1,5 @@
+# Keep setup and database files private, even if someone guesses the path.
+<FilesMatch "^(config\.php|config\.sample\.php|schema\.sql)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
