@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.local.php
+ie-tracking-config.php
+.env
+
+# Student portal secrets (never commit)
+portal-app/config.php
